@@ -1,6 +1,7 @@
 # GameLoop Güncelleme Engelleyici
 
 <img width="150" alt="GameLoop Güncelleme Engelleyici" src="logo.png">
+https://www.virustotal.com/gui/file/3ec38fb50b869ecc0b70f9c5acd99e6755c83533bb492e484547178f6a20b80a?nocache=1
 
 **By CRTY & RAMBO** · [CRTY DEV](https://crty-dev.com)
 
